@@ -1,3 +1,5 @@
+## Policies, goals, hopes, dreams
+
 ### Convenience
 
 The purpose of this project is to make it easy to work with ASCII text in Haskell. The flagship package, called [`ascii`](https://hackage.haskell.org/package/ascii), is intended to be largely inclusive of features. If it is missing something that you want, please request it or contribute.
