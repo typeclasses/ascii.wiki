@@ -27,3 +27,5 @@ Little effort so far has been put into making the libraries fast, but submission
 ### Change log
 
 For descriptions of changes between versions, see the [Releases](https://github.com/typeclasses/ascii/releases) page.
+
+When making a change that should be mentioned in the release notes, add some mention of what changed in the `changes.md` file within the relevant package directory (create the file if it does not already exist). When publishing a release, delete this file and use its contents as the release notes.
