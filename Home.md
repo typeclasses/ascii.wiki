@@ -1,0 +1,29 @@
+### Convenience
+
+The purpose of this project is to make it easy to work with ASCII text in Haskell. The flagship package, called [`ascii`](https://hackage.haskell.org/package/ascii), is intended to be largely inclusive of features. If it is missing something that you want, please request it or contribute. Even very simple additions can be great usability improvements.
+
+### Stability
+
+The project is broken into several packages so that core concepts can be provided in stable libraries that are not released often. In particular, the [`ascii-char`](https://hackage.haskell.org/package/ascii-char) package, which defines the 128-constructor `Char` type, should see releases, even minor ones, very sparingly. The goal in keeping this package stable is to allow other libraries to depend on it without introducing any ongoing maintenance hassle.
+
+The larger the package, the more willing we should be to make minor and major releases. The [`ascii`](https://hackage.haskell.org/package/ascii) package in particular should prioritize improvement over stability. 
+
+Brief support of [PVP](https://pvp.haskell.org/): In the version "A.B.C.D", the first two numbers "A.B" represent the *major* version, "C" is the *minor* version, and "D" is the *patch* version. Patch releases do not change the API at all (bug fixes, performance improvements, supporting new dependency versions), and minor releases are limited to backwards-compatible changes (such as adding a new function).
+
+### Dependencies
+
+The goal is to support new releases of dependencies as quickly as possible.
+
+We support any version of GHC that was released within the last two years, plus one older version. Support for anything older will be dropped, even if there is no compelling reason, to make things easier to maintain. (If you have some need for support of older compilers, talk to us about changing this policy.)
+
+Version bounds (the `build-depends` files in Cabal files) should reflect the versions that have been tested; a package should not declare support for a version unless there is an [Action](https://github.com/typeclasses/ascii/actions) that actually builds with it.
+
+These packages are all included in the [Stackage](https://github.com/commercialhaskell/stackage/) package set.
+
+### Performance
+
+Little effort so far has been put into making the libraries fast, but submissions of benchmarks and performance improvements would be welcome.
+
+### Change log
+
+For descriptions of changes between versions, see the [Releases](https://github.com/typeclasses/ascii/releases) page.
